@@ -14,7 +14,7 @@ Paste this file to your AI coding agent together with this repo.
 ## Steps
 
 1. Pick an object with a strong silhouette and a few recognizable features. Symmetric objects flip more easily.
-2. Add a model function in `models.py` using the helpers in `shapes.py` (`loft`, `line`, `solid`). Keep features as separate timed strokes so they reveal one by one.
+2. Add a model function in `models.py` following `kitten()`: `spline` from `shapes.py` for surfaces, `d.solid` for the cage and `d.line` for timed feature strokes. Keep features as separate timed strokes so they reveal one by one.
 3. Run `python export_web.py`, open `index.html` and check it at 0%, 50% and 100% detail.
 4. Record the page at 1080 × 1350 for four full turns. The web renderer blends lines slightly differently from the original film. That is fine.
 5. Write a two-line caption: what never changes, and one thing to watch for.
