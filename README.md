@@ -20,7 +20,8 @@
   <a href="#why-the-direction-is-ambiguous">Why it flips</a> ·
   <a href="#use-it">Use it</a> ·
   <a href="#make-your-own-object">Make your own</a> ·
-  <a href="#license">License</a>
+  <a href="#license">License</a> ·
+  <a href="https://discord.gg/MXBYHMpWk8">Discord</a>
 </p>
 
 <p align="center">
@@ -80,6 +81,8 @@ python export_web.py
 ```
 
 This rewrites `cat.js` and `car.js` (XYZ strokes plus 480 silhouette poses per turn). Work on a copy. See [RECREATE.md](RECREATE.md) to turn a new object into a short video, or hand [prompt.txt](prompt.txt) to your coding agent for a guided remix.
+
+Made something flip? [Come show me in the Discord](https://discord.gg/MXBYHMpWk8).
 
 ## Architecture
 
